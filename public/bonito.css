@@ -1,0 +1,31 @@
+body {
+    text-align: center;
+    background-color: rgb(255, 224, 224);
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+table {
+    width: 500px;
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px solid;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 8px;
+}
+
+textarea {
+    width: 500px;
+    height: 100px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+input {
+    padding: 5px;
+}
